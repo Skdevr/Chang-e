@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { Navbar } from '@/components/Navbar'
 import { Hero } from '@/components/Hero'
 import { Features } from '@/components/Features'
@@ -32,6 +33,7 @@ export default function App() {
       <Suspense fallback={<SectionFallback />}>
         <Footer />
       </Suspense>
+      <Analytics />
     </div>
   )
 }
